@@ -6,24 +6,24 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#08090d">
 
-  <title>Kōon OS — Atomic, Immutable Fedora bootc Linux</title>
-  <meta name="description" content="Kōon OS is an immutable, Fedora bootc-based Linux distribution built for daily desktop speed, atomic updates, instant rollbacks, and deep customization.">
+  <title>Kōon OS &amp; Apps — Atomic Fedora bootc Linux &amp; Native Desktop Apps</title>
+  <meta name="description" content="Kōon OS &amp; Apps — immutable Fedora bootc Linux distribution and native desktop apps ecosystem: Neiro, Nocturne, Kōon DSP, and Prism.">
   <link rel="canonical" href="https://koon-os.duckdns.org/">
   <link id="site-favicon" rel="icon" type="image/png" href="./logo.png">
 
   <!-- OpenGraph -->
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Kōon OS">
-  <meta property="og:title" content="Kōon OS — Atomic, Immutable Fedora bootc Linux">
-  <meta property="og:description" content="Immutable, Fedora bootc-based Linux distribution built for daily desktop speed, atomic updates, instant rollbacks, custom BORE/NTSYNC kernel, and PipeWire DSP.">
+  <meta property="og:site_name" content="Kōon OS &amp; Apps">
+  <meta property="og:title" content="Kōon OS &amp; Apps — Atomic Fedora bootc Linux &amp; Native Desktop Apps">
+  <meta property="og:description" content="Immutable Fedora bootc Linux distribution and native desktop apps: Neiro, Nocturne, Kōon DSP, and Prism.">
   <meta property="og:url" content="https://koon-os.duckdns.org/">
   <meta property="og:image" content="https://egehansimarikk.github.io/logo.png">
   <meta property="og:image:alt" content="Kōon OS Logo">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Kōon OS — Atomic, Immutable Fedora bootc Linux">
-  <meta name="twitter:description" content="Immutable, Fedora bootc-based Linux distribution built for daily desktop speed, atomic updates, instant rollbacks, custom BORE/NTSYNC kernel, and PipeWire DSP.">
+  <meta name="twitter:title" content="Kōon OS &amp; Apps — Atomic Fedora bootc Linux &amp; Native Desktop Apps">
+  <meta name="twitter:description" content="Immutable Fedora bootc Linux distribution and native desktop apps: Neiro, Nocturne, Kōon DSP, and Prism.">
   <meta name="twitter:image" content="https://egehansimarikk.github.io/logo.png">
 
   <!-- No-JS Fallback Redirect -->
@@ -301,8 +301,49 @@
       transition: transform 0.18s ease;
     }
 
-    .cta-button:hover .cta-arrow {
+    .cta-button:hover .cta-arrow,
+    .cta-button-secondary:hover .cta-arrow {
       transform: translateX(3px);
+    }
+
+    .cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cta-button-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 11px 18px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #e5e7eb;
+      font-size: 13.5px;
+      font-weight: 500;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .cta-button-secondary:hover {
+      transform: translateY(-1px);
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(34, 211, 238, 0.35);
+      color: #ffffff;
+    }
+
+    .cta-button-secondary:active {
+      transform: translateY(0);
+    }
+
+    .cta-button-secondary:focus-visible {
+      outline: 2px solid var(--cyan);
+      outline-offset: 3px;
     }
 
     .helper-text {
@@ -344,6 +385,7 @@
       }
 
       .cta-button,
+      .cta-button-secondary,
       .cta-arrow {
         transition: none;
       }
@@ -370,11 +412,11 @@
 
       <span class="badge">
         <span class="badge-dot" aria-hidden="true"></span>
-        <span>Kōon OS</span>
+        <span>Kōon OS &amp; Apps</span>
       </span>
 
-      <h1 id="page-title">Kōon OS</h1>
-      <p class="subtitle">Atomic, Immutable Fedora bootc Linux</p>
+      <h1 id="page-title">Kōon OS &amp; Apps</h1>
+      <p class="subtitle">Immutable Fedora bootc Linux &amp; native desktop apps — Neiro, Nocturne, Kōon DSP &amp; Prism</p>
     </header>
 
     <div class="url-pill" title="https://koon-os.duckdns.org/">
@@ -388,7 +430,7 @@
     <section class="status-block" aria-label="Redirect progress">
       <div class="status-row" role="status" aria-live="polite">
         <span class="spinner" aria-hidden="true"></span>
-        <span id="redirect-status">Redirecting to Kōon OS in 6s...</span>
+        <span id="redirect-status">Redirecting to Kōon OS &amp; Apps in 6s...</span>
       </div>
 
       <div class="progress-track" id="progress-track" role="progressbar" aria-label="Redirect progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
@@ -396,12 +438,19 @@
       </div>
     </section>
 
-    <a id="redirect-link" class="cta-button" href="https://koon-os.duckdns.org/" rel="noopener">
-      <span>Open Kōon OS</span>
-      <span class="cta-arrow" aria-hidden="true">→</span>
-    </a>
+    <div class="cta-group">
+      <a id="redirect-link" class="cta-button" href="https://koon-os.duckdns.org/" rel="noopener">
+        <span>Open Kōon OS</span>
+        <span class="cta-arrow" aria-hidden="true">→</span>
+      </a>
 
-    <p class="helper-text">Don’t want to wait? Click above to open Kōon OS immediately.</p>
+      <a id="apps-link" class="cta-button-secondary" href="https://koon-os.duckdns.org/apps" rel="noopener">
+        <span>Browse Native Apps</span>
+        <span class="cta-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <p class="helper-text">Don’t want to wait? Jump straight to Kōon OS or browse the native apps.</p>
   </main>
 
   <script>
@@ -453,6 +502,7 @@
 
       var target = resolveTargetUrl(loc);
       var linkEl = document.getElementById("redirect-link");
+      var appsLinkEl = document.getElementById("apps-link");
       var urlEl = document.getElementById("target-url");
       var pillEl = urlEl ? urlEl.parentElement : null;
       var statusEl = document.getElementById("redirect-status");
@@ -471,7 +521,7 @@
 
       var remainingSeconds = TOTAL_SECONDS;
       if (statusEl) {
-        statusEl.textContent = "Redirecting to Kōon OS in " + remainingSeconds + "s...";
+        statusEl.textContent = "Redirecting to Kōon OS & Apps in " + remainingSeconds + "s...";
       }
 
       if (fillEl) {
@@ -491,7 +541,7 @@
         remainingSeconds -= 1;
         if (remainingSeconds >= 1) {
           if (statusEl) {
-            statusEl.textContent = "Redirecting to Kōon OS in " + remainingSeconds + "s...";
+            statusEl.textContent = "Redirecting to Kōon OS & Apps in " + remainingSeconds + "s...";
           }
           if (trackEl) {
             var pct = Math.round(((TOTAL_SECONDS - remainingSeconds) / TOTAL_SECONDS) * 100);
@@ -510,11 +560,16 @@
         window.location.replace(target.href);
       }, REDIRECT_DELAY_MS);
 
+      function cancelRedirect() {
+        window.clearTimeout(redirectTimer);
+        window.clearInterval(countdownInterval);
+      }
+
       if (linkEl) {
-        linkEl.addEventListener("click", function () {
-          window.clearTimeout(redirectTimer);
-          window.clearInterval(countdownInterval);
-        });
+        linkEl.addEventListener("click", cancelRedirect);
+      }
+      if (appsLinkEl) {
+        appsLinkEl.addEventListener("click", cancelRedirect);
       }
     })();
   </script>
